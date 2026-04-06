@@ -1,0 +1,78 @@
+[
+    {
+    "category": "Core Java",
+    "difficulty": "Easy",
+    "company": ["TCS", "Infosys"],
+    "q": "What is JVM?",
+    "a": "JVM executes Java bytecode and provides platform independence."
+    },
+    {
+    "category": "Core Java",
+    "difficulty": "Easy",
+    "company": ["Wipro", "Capgemini"],
+    "q": "What is JDK?",
+    "a": "JDK is Java Development Kit used to develop Java applications."
+    },
+    {
+    "category": "OOP",
+    "difficulty": "Medium",
+    "company": ["TCS", "Cognizant"],
+    "q": "Explain polymorphism with example",
+    "a": "Polymorphism allows one interface to be used for multiple implementations.",
+    "code": "class A { void show(){System.out.println(\"A\");}}\nclass B extends A { void show(){System.out.println(\"B\");}}"
+    },
+    {
+    "category": "Collections",
+    "difficulty": "Medium",
+    "company": ["Amazon", "Flipkart"],
+    "q": "Difference between HashMap and TreeMap?",
+    "a": "HashMap is unordered, TreeMap is sorted based on keys."
+    },
+    {
+    "category": "Collections",
+    "difficulty": "Hard",
+    "company": ["Amazon", "Microsoft"],
+    "q": "How HashMap works internally?",
+    "a": "Uses hashing + buckets + linked list / tree for collision handling."
+    },
+    {
+    "category": "Multithreading",
+    "difficulty": "Medium",
+    "company": ["Infosys"],
+    "q": "What is synchronization?",
+    "a": "Ensures only one thread accesses critical section."
+    },
+    {
+    "category": "Java 8",
+    "difficulty": "Medium",
+    "company": ["Amazon"],
+    "q": "What is Stream API?",
+    "a": "Used for processing collections in functional style.",
+    "code": "list.stream().filter(x -> x>10).forEach(System.out::println);"
+    },
+    {
+    "category": "Coding",
+    "difficulty": "Easy",
+    "company": ["TCS"],
+    "q": "Reverse a string",
+    "a": "Using loop or StringBuilder reverse()",
+    "code": "new StringBuilder(\"hello\").reverse();"
+    },
+    {
+    "category": "Coding",
+    "difficulty": "Medium",
+    "company": ["Infosys"],
+    "q": "Check palindrome",
+    "a": "Compare string with reversed version",
+    "code": "s.equals(new StringBuilder(s).reverse().toString());"
+    },
+    {
+    "category": "Spring",
+    "difficulty": "Medium",
+    "company": ["Cognizant"],
+    "q": "What is dependency injection?",
+    "a": "Providing dependencies from outside instead of creating inside class."
+    }
+    
+    ]
+    

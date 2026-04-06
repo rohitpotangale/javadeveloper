@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== ROOT COLORS ===== */
+:root {
+--bg: white;
+--card: #111827;
+--border: #374151;
+--text-muted: #9ca3af;
+--primary: #2563eb;
+--primary-hover: #1d4ed8;
+--output-bg: #000000;
+--output-text: #22c55e;
+--text: #ffffff;
+--text-h: #ffffff;
+}
+
+/* ===== BODY ===== */
+body {
+margin: 0;
+background: var(--bg);
+color: var(--text);
+font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* ===== ROOT CONTAINER ===== */
+#root {
+max-width: 900px;
+margin: auto;
+padding: 20px;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+color: #ffffff;
+margin: 0;
+}
+
+/* ===== INPUT ===== */
+.input {
+width: 100%;
+padding: 14px;
+margin-bottom: 12px;
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 10px;
+color: #ffffff;
+font-size: 14px;
+outline: none;
+}
+
+.input::placeholder {
+color: var(--text-muted);
+}
+
+.input:focus {
+border-color: var(--primary);
+}
+
+/* ===== BUTTON ===== */
+.btn {
+width: 100%;
+padding: 12px;
+background: var(--primary);
+color: white;
+border-radius: 10px;
+font-weight: 600;
+border: none;
+cursor: pointer;
+}
+
+.btn:hover {
+background: var(--primary-hover);
+}
+
+/* SMALL BUTTON */
+.btn-sm {
+padding: 6px 10px;
+background: #374151;
+color: white;
+border-radius: 6px;
+font-size: 12px;
+border: none;
+cursor: pointer;
+}
+
+.btn-sm:hover {
+background: #4b5563;
+}
+
+/* ===== CARD ===== */
+.card {
+padding: 16px;
+background: var(--card);
+border-radius: 10px;
+border: 1px solid var(--border);
+}
+
+/* ===== OUTPUT BOX ===== */
+.output-box {
+background: var(--output-bg);
+border: 1px solid var(--border);
+border-radius: 10px;
+padding: 12px;
+min-height: 120px;
+}
+
+.output-text {
+color: var(--output-text);
+font-family: monospace;
+font-size: 13px;
+white-space: pre-wrap;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+background: #4b5563;
+border-radius: 10px;
+}
+
+/* ===== LABEL ===== */
+label {
+color: var(--text-muted);
+font-size: 13px;
+}

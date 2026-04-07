@@ -1,78 +1,460 @@
 [
     {
-    "category": "Core Java",
-    "difficulty": "Easy",
-    "company": ["TCS", "Infosys"],
-    "q": "What is JVM?",
-    "a": "JVM executes Java bytecode and provides platform independence."
+      "category": "Core Java",
+      "difficulty": "Easy",
+      "company": ["TCS", "Infosys"],
+      "q": "What is platform independence in Java?",
+      "a": "Platform independence means Java code can run on any system without modification. This is achieved by compiling Java code into bytecode, which is executed by the JVM on different platforms."
     },
     {
-    "category": "Core Java",
-    "difficulty": "Easy",
-    "company": ["Wipro", "Capgemini"],
-    "q": "What is JDK?",
-    "a": "JDK is Java Development Kit used to develop Java applications."
+      "category": "Core Java",
+      "difficulty": "Easy",
+      "company": ["Wipro"],
+      "q": "What is bytecode in Java?",
+      "a": "Bytecode is intermediate code generated after compiling Java source code. It is not machine-specific and is executed by the JVM."
     },
     {
-    "category": "OOP",
-    "difficulty": "Medium",
-    "company": ["TCS", "Cognizant"],
-    "q": "Explain polymorphism with example",
-    "a": "Polymorphism allows one interface to be used for multiple implementations.",
-    "code": "class A { void show(){System.out.println(\"A\");}}\nclass B extends A { void show(){System.out.println(\"B\");}}"
+      "category": "Core Java",
+      "difficulty": "Medium",
+      "company": ["Infosys"],
+      "q": "Why is Java called a strongly typed language?",
+      "a": "Java is strongly typed because every variable must be declared with a data type, and type checking is done at compile time to prevent errors."
     },
     {
-    "category": "Collections",
-    "difficulty": "Medium",
-    "company": ["Amazon", "Flipkart"],
-    "q": "Difference between HashMap and TreeMap?",
-    "a": "HashMap is unordered, TreeMap is sorted based on keys."
+      "category": "OOP",
+      "difficulty": "Easy",
+      "company": ["TCS"],
+      "q": "What are the four pillars of OOP?",
+      "a": "The four pillars are Encapsulation, Inheritance, Polymorphism, and Abstraction. These help in building modular and reusable code."
     },
     {
-    "category": "Collections",
-    "difficulty": "Hard",
-    "company": ["Amazon", "Microsoft"],
-    "q": "How HashMap works internally?",
-    "a": "Uses hashing + buckets + linked list / tree for collision handling."
+      "category": "OOP",
+      "difficulty": "Medium",
+      "company": ["Capgemini"],
+      "q": "What is runtime polymorphism?",
+      "a": "Runtime polymorphism occurs when a method is overridden in a subclass and the decision of which method to call is made at runtime using dynamic method dispatch."
     },
     {
-    "category": "Multithreading",
-    "difficulty": "Medium",
-    "company": ["Infosys"],
-    "q": "What is synchronization?",
-    "a": "Ensures only one thread accesses critical section."
+      "category": "Collections",
+      "difficulty": "Medium",
+      "company": ["Amazon"],
+      "q": "What is the difference between List and Set?",
+      "a": "List allows duplicate elements and maintains insertion order, while Set does not allow duplicates and may not maintain order depending on implementation."
     },
     {
-    "category": "Java 8",
-    "difficulty": "Medium",
-    "company": ["Amazon"],
-    "q": "What is Stream API?",
-    "a": "Used for processing collections in functional style.",
-    "code": "list.stream().filter(x -> x>10).forEach(System.out::println);"
+      "category": "Collections",
+      "difficulty": "Hard",
+      "company": ["Amazon", "Microsoft"],
+      "q": "What is load factor in HashMap?",
+      "a": "Load factor determines when HashMap should resize. Default is 0.75. When size exceeds capacity * load factor, the map resizes to maintain performance."
     },
     {
-    "category": "Coding",
-    "difficulty": "Easy",
-    "company": ["TCS"],
-    "q": "Reverse a string",
-    "a": "Using loop or StringBuilder reverse()",
-    "code": "new StringBuilder(\"hello\").reverse();"
+      "category": "JVM",
+      "difficulty": "Medium",
+      "company": ["Oracle"],
+      "q": "What is class loader in Java?",
+      "a": "Class loader is responsible for loading class files into JVM memory. There are three types: Bootstrap, Extension, and Application class loaders."
     },
     {
-    "category": "Coding",
-    "difficulty": "Medium",
-    "company": ["Infosys"],
-    "q": "Check palindrome",
-    "a": "Compare string with reversed version",
-    "code": "s.equals(new StringBuilder(s).reverse().toString());"
+      "category": "JVM",
+      "difficulty": "Hard",
+      "company": ["Google"],
+      "q": "What is Metaspace in JVM?",
+      "a": "Metaspace stores class metadata. Unlike PermGen, it uses native memory and grows dynamically, reducing OutOfMemoryError issues."
     },
     {
-    "category": "Spring",
-    "difficulty": "Medium",
-    "company": ["Cognizant"],
-    "q": "What is dependency injection?",
-    "a": "Providing dependencies from outside instead of creating inside class."
+      "category": "Multithreading",
+      "difficulty": "Easy",
+      "company": ["Infosys"],
+      "q": "What is a thread lifecycle?",
+      "a": "Thread lifecycle includes New, Runnable, Running, Blocked, and Terminated states."
+    },
+    {
+      "category": "Multithreading",
+      "difficulty": "Hard",
+      "company": ["Amazon"],
+      "q": "What is race condition?",
+      "a": "Race condition occurs when multiple threads access shared data simultaneously and result depends on execution order, leading to unpredictable results."
+    },
+    {
+      "category": "Exception Handling",
+      "difficulty": "Easy",
+      "company": ["TCS"],
+      "q": "What is try-catch block?",
+      "a": "It is used to handle exceptions. Code inside try is executed, and if exception occurs, catch block handles it."
+    },
+    {
+      "category": "Exception Handling",
+      "difficulty": "Medium",
+      "company": ["Wipro"],
+      "q": "What is custom exception?",
+      "a": "Custom exception is user-defined exception created by extending Exception or RuntimeException classes."
+    },
+    {
+      "category": "Java 8+",
+      "difficulty": "Medium",
+      "company": ["Amazon"],
+      "q": "What is functional interface?",
+      "a": "A functional interface has exactly one abstract method and can be used with lambda expressions."
+    },
+    {
+      "category": "Java 8+",
+      "difficulty": "Hard",
+      "company": ["Google"],
+      "q": "What is parallel stream?",
+      "a": "Parallel streams divide tasks into multiple threads for faster processing using ForkJoinPool."
+    },
+    {
+      "category": "Spring Boot",
+      "difficulty": "Easy",
+      "company": ["Infosys"],
+      "q": "What is Spring Boot starter?",
+      "a": "Starter is a dependency that simplifies project setup by including required libraries automatically."
+    },
+    {
+      "category": "Spring Boot",
+      "difficulty": "Hard",
+      "company": ["Amazon"],
+      "q": "What is @SpringBootApplication?",
+      "a": "It is a combination of @Configuration, @EnableAutoConfiguration, and @ComponentScan used to bootstrap Spring Boot applications."
+    },
+    {
+      "category": "Hibernate/JPA",
+      "difficulty": "Medium",
+      "company": ["Oracle"],
+      "q": "What is lazy loading?",
+      "a": "Lazy loading delays loading of related data until it is actually needed, improving performance."
+    },
+    {
+      "category": "Microservices",
+      "difficulty": "Hard",
+      "company": ["Flipkart"],
+      "q": "What is API Gateway?",
+      "a": "API Gateway acts as a single entry point for all client requests and routes them to appropriate microservices."
+    },
+    {
+      "category": "System Design",
+      "difficulty": "Hard",
+      "company": ["Amazon"],
+      "q": "How would you design a scalable logging system?",
+      "a": "Use distributed log collectors, message queues like Kafka, storage like Elasticsearch, and indexing for fast retrieval."
     }
-    
-    ]
-    
+    ,
+        {
+          "category": "Collections",
+          "difficulty": "Hard",
+          "company": ["Amazon", "Microsoft"],
+          "q": "How does ConcurrentHashMap work internally?",
+          "a": "ConcurrentHashMap allows multiple threads to read and write without full locking. In Java 8, it uses a combination of CAS (Compare-And-Swap) and synchronized blocks at bucket level instead of segment locking.\n\nExample:\nConcurrentHashMap<String, Integer> map = new ConcurrentHashMap<>();\nmap.put(\"A\", 1);\nmap.putIfAbsent(\"A\", 2);\n\nExplanation:\n- Multiple threads can read simultaneously\n- Write operations lock only specific bucket\n- Improves performance compared to Hashtable"
+        },
+        {
+          "category": "Multithreading",
+          "difficulty": "Hard",
+          "company": ["Google"],
+          "q": "What is volatile keyword and when should you use it?",
+          "a": "volatile ensures visibility of variable changes across threads but does not guarantee atomicity.\n\nExample:\nclass Test {\n  volatile boolean flag = false;\n}\n\nExplanation:\n- Changes made by one thread are visible to others\n- Used for flags and simple state checks\n- Not suitable for increment operations (not atomic)"
+        },
+        {
+          "category": "JVM",
+          "difficulty": "Hard",
+          "company": ["Oracle"],
+          "q": "What happens during class loading process in JVM?",
+          "a": "Class loading has 3 steps: Loading, Linking, Initialization.\n\nExample:\nClass.forName(\"MyClass\");\n\nExplanation:\n1. Loading → class file loaded into memory\n2. Linking → verification, preparation, resolution\n3. Initialization → static variables assigned values\n\nThis process ensures class is ready before execution."
+        },
+        {
+          "category": "Java 8+",
+          "difficulty": "Medium",
+          "company": ["Amazon"],
+          "q": "Difference between map() and flatMap() in streams?",
+          "a": "map() transforms each element, flatMap() flattens nested structures.\n\nExample:\nList<List<Integer>> list = Arrays.asList(Arrays.asList(1,2), Arrays.asList(3,4));\nlist.stream().flatMap(x -> x.stream()).forEach(System.out::println);\n\nExplanation:\n- map → one-to-one mapping\n- flatMap → one-to-many flattening"
+        },
+        {
+          "category": "Spring Boot",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "How does @Transactional work internally?",
+          "a": "@Transactional uses AOP (proxy-based). It starts a transaction before method execution and commits/rollbacks after execution.\n\nExample:\n@Transactional\npublic void saveData() {\n  // DB operations\n}\n\nExplanation:\n- Proxy intercepts method call\n- Opens transaction\n- Commits if success\n- Rollback if exception"
+        },
+        {
+          "category": "Exception Handling",
+          "difficulty": "Medium",
+          "company": ["Infosys"],
+          "q": "What is exception propagation?",
+          "a": "Exception propagation means an exception moves up the call stack until handled.\n\nExample:\nvoid method1() { method2(); }\nvoid method2() { throw new RuntimeException(); }\n\nExplanation:\n- If not handled, JVM handles it\n- Useful for centralized exception handling"
+        },
+        {
+          "category": "OOP",
+          "difficulty": "Hard",
+          "company": ["Microsoft"],
+          "q": "What is composition vs inheritance?",
+          "a": "Composition means HAS-A relationship, inheritance means IS-A relationship.\n\nExample:\nclass Engine {}\nclass Car { Engine e = new Engine(); }\n\nExplanation:\n- Composition is more flexible\n- Preferred over inheritance in many designs"
+        },
+        {
+          "category": "System Design",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "How would you design a rate limiter?",
+          "a": "Use token bucket or leaky bucket algorithm.\n\nExample:\nAllow 10 requests per second using counter.\n\nExplanation:\n- Store request count in Redis\n- Reset counter every second\n- Reject requests after limit\n- Used in APIs for throttling"
+        },
+        {
+          "category": "Microservices",
+          "difficulty": "Hard",
+          "company": ["Flipkart"],
+          "q": "What is circuit breaker pattern?",
+          "a": "Circuit breaker prevents system from calling failing service repeatedly.\n\nExample:\nUse Resilience4j or Hystrix.\n\nExplanation:\n- CLOSED → normal\n- OPEN → stop calls\n- HALF-OPEN → test recovery"
+        },
+        {
+          "category": "Hibernate/JPA",
+          "difficulty": "Medium",
+          "company": ["Oracle"],
+          "q": "What is N+1 query problem?",
+          "a": "It occurs when one query loads parent and N queries load children.\n\nExample:\nList<User> users = repo.findAll();\n\nExplanation:\n- Causes performance issue\n- Solved using JOIN FETCH"
+        },
+        {
+          "category": "Concurrency",
+          "difficulty": "Hard",
+          "company": ["Google"],
+          "q": "What is Compare-And-Swap (CAS)?",
+          "a": "CAS is an atomic operation used in concurrent programming.\n\nExample:\nAtomicInteger a = new AtomicInteger(1);\na.compareAndSet(1,2);\n\nExplanation:\n- Avoids locks\n- Used in high-performance systems"
+        },
+        {
+          "category": "Core Java",
+          "difficulty": "Medium",
+          "company": ["TCS"],
+          "q": "What is immutability in Java?",
+          "a": "Immutable objects cannot be changed after creation.\n\nExample:\nString s = \"hello\";\n\nExplanation:\n- Thread-safe\n- Used in caching and keys"
+        },
+        {
+          "category": "Collections",
+          "difficulty": "Medium",
+          "company": ["Amazon"],
+          "q": "What is fail-fast vs fail-safe iterator?",
+          "a": "Fail-fast throws exception if modified, fail-safe works on copy.\n\nExample:\nIterator it = list.iterator();\n\nExplanation:\n- ArrayList → fail-fast\n- CopyOnWriteArrayList → fail-safe"
+        },
+        {
+          "category": "Multithreading",
+          "difficulty": "Medium",
+          "company": ["Infosys"],
+          "q": "Difference between sleep() and wait()?",
+          "a": "sleep() pauses thread, wait() releases lock.\n\nExample:\nThread.sleep(1000);\n\nExplanation:\n- wait() used in synchronization\n- sleep() does not release lock"
+        },
+        {
+          "category": "JVM",
+          "difficulty": "Medium",
+          "company": ["Oracle"],
+          "q": "What is GC root?",
+          "a": "GC root is starting point for garbage collection.\n\nExplanation:\n- Local variables\n- Static fields\n- Active threads\n- Objects reachable from roots are not collected"
+        }
+    ,
+        {
+          "category": "Collections",
+          "difficulty": "Hard",
+          "company": ["Amazon", "Google"],
+          "q": "Why is HashMap not thread-safe and what problems can occur in multithreaded environments?",
+          "a": "HashMap is not thread-safe because multiple threads can modify it simultaneously without synchronization.\n\nExample:\nMap<Integer, String> map = new HashMap<>();\n\nExplanation:\n- Concurrent writes can cause data corruption\n- In Java 7, infinite loop could occur during resizing\n- Lost updates may happen\n\nSolution:\n- Use ConcurrentHashMap\n- Or Collections.synchronizedMap()"
+        },
+        {
+          "category": "Multithreading",
+          "difficulty": "Hard",
+          "company": ["Microsoft"],
+          "q": "What is thread starvation and how can it occur?",
+          "a": "Thread starvation happens when a thread does not get CPU time because other threads have higher priority.\n\nExample:\nThread t1 = new Thread();\nt1.setPriority(Thread.MAX_PRIORITY);\n\nExplanation:\n- Low priority threads may never execute\n- Happens in poorly designed scheduling\n\nSolution:\n- Avoid priority misuse\n- Use fair locks"
+        },
+        {
+          "category": "JVM",
+          "difficulty": "Hard",
+          "company": ["Oracle"],
+          "q": "What causes OutOfMemoryError: Metaspace and how to fix it?",
+          "a": "Metaspace OOM occurs when class metadata exceeds memory.\n\nExample:\n-DMaxMetaspaceSize=128m\n\nExplanation:\n- Too many classes loaded\n- Classloader leaks\n\nFix:\n- Increase metaspace size\n- Fix classloader leaks"
+        },
+        {
+          "category": "Java 8+",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "Why should you avoid using parallel streams in certain cases?",
+          "a": "Parallel streams can degrade performance if used incorrectly.\n\nExample:\nlist.parallelStream().forEach(System.out::println);\n\nExplanation:\n- Uses ForkJoinPool (shared)\n- Not good for IO operations\n- Overhead for small datasets\n\nUse only for CPU-intensive tasks"
+        },
+        {
+          "category": "Spring Boot",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "Why does @Transactional not work on private methods?",
+          "a": "Spring uses proxy-based AOP. Private methods are not proxied.\n\nExample:\n@Transactional\nprivate void save() {}\n\nExplanation:\n- Proxy intercepts only public methods\n- Internal method calls bypass proxy\n\nSolution:\n- Use public methods\n- Or move logic to another bean"
+        },
+        {
+          "category": "Hibernate/JPA",
+          "difficulty": "Hard",
+          "company": ["Oracle"],
+          "q": "What is dirty checking in Hibernate?",
+          "a": "Dirty checking automatically detects changes in entity objects and updates DB.\n\nExample:\nuser.setName(\"John\");\n\nExplanation:\n- No explicit update query needed\n- Happens at transaction commit\n- Improves developer productivity"
+        },
+        {
+          "category": "Concurrency",
+          "difficulty": "Hard",
+          "company": ["Google"],
+          "q": "What is ABA problem in CAS operations?",
+          "a": "ABA problem occurs when a value changes from A→B→A, making CAS think nothing changed.\n\nExample:\nAtomicReference\n\nExplanation:\n- CAS fails to detect intermediate change\n- Use AtomicStampedReference to solve"
+        },
+        {
+          "category": "System Design",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "How would you design a distributed cache system?",
+          "a": "Use Redis cluster with sharding and replication.\n\nExplanation:\n- Partition data across nodes\n- Use consistent hashing\n- Add replication for fault tolerance\n- Use TTL for cache eviction"
+        },
+        {
+          "category": "Microservices",
+          "difficulty": "Hard",
+          "company": ["Flipkart"],
+          "q": "What is eventual consistency?",
+          "a": "Eventual consistency means data will become consistent over time.\n\nExplanation:\n- Used in distributed systems\n- No immediate consistency\n- Example: NoSQL databases"
+        },
+        {
+          "category": "Core Java",
+          "difficulty": "Hard",
+          "company": ["Microsoft"],
+          "q": "Why String is immutable in Java?",
+          "a": "String is immutable for security, performance, and thread safety.\n\nExplanation:\n- Safe for caching (String pool)\n- Used in class loading\n- Prevents data corruption"
+        },
+        {
+          "category": "Collections",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "What happens when hashCode() is not overridden properly?",
+          "a": "Objects may not be stored/retrieved correctly in HashMap.\n\nExample:\nmap.get(key) may return null\n\nExplanation:\n- Violates contract between equals() and hashCode()\n- Leads to incorrect behavior"
+        },
+        {
+          "category": "Multithreading",
+          "difficulty": "Hard",
+          "company": ["Google"],
+          "q": "What is ThreadLocal and when to use it?",
+          "a": "ThreadLocal provides thread-specific variables.\n\nExample:\nThreadLocal<Integer> local = new ThreadLocal<>();\n\nExplanation:\n- Each thread gets its own copy\n- Used in frameworks like Spring"
+        },
+        {
+          "category": "JVM",
+          "difficulty": "Hard",
+          "company": ["Oracle"],
+          "q": "What is Stop-The-World (STW) event?",
+          "a": "STW pauses all application threads during GC.\n\nExplanation:\n- Happens in GC cycles\n- Affects performance\n- Modern GC reduces pause time"
+        },
+        {
+          "category": "Java 8+",
+          "difficulty": "Hard",
+          "company": ["Amazon"],
+          "q": "What is Spliterator in Java?",
+          "a": "Spliterator is used to traverse and split elements for parallel processing.\n\nExplanation:\n- Used internally by streams\n- Supports parallel execution"
+        },
+        {
+          "category": "Exception Handling",
+          "difficulty": "Hard",
+          "company": ["Microsoft"],
+          "q": "Why should you not catch Throwable?",
+          "a": "Catching Throwable includes Errors which should not be handled.\n\nExplanation:\n- Errors are serious issues (OutOfMemoryError)\n- Only catch Exception or specific exceptions"
+        },
+            {
+              "category": "JVM",
+              "difficulty": "Hard",
+              "company": ["Amazon", "Oracle"],
+              "q": "Why does memory leak happen in Java even though it has Garbage Collection?",
+              "a": "Memory leaks in Java occur when objects are no longer needed but still referenced, so GC cannot remove them.\n\nExample:\nList<Object> list = new ArrayList<>();\nwhile(true) {\n  list.add(new Object());\n}\n\nExplanation:\n- Objects are still referenced in list\n- GC cannot collect them\n- Heap memory fills up\n\nReal Fix:\n- Remove unused references\n- Use weak references\n- Monitor with tools like VisualVM"
+            },
+            {
+              "category": "Multithreading",
+              "difficulty": "Hard",
+              "company": ["Google"],
+              "q": "Why can double-checked locking fail without volatile?",
+              "a": "Without volatile, instruction reordering may cause partially constructed object to be visible.\n\nExample:\nprivate static Singleton instance;\n\nExplanation:\n- JVM may reorder object creation steps\n- Another thread may see incomplete object\n\nFix:\nprivate static volatile Singleton instance;"
+            },
+            {
+              "category": "Spring Boot",
+              "difficulty": "Hard",
+              "company": ["Amazon"],
+              "q": "Why do you get LazyInitializationException in Hibernate?",
+              "a": "It occurs when accessing lazy-loaded data outside session.\n\nExample:\nuser.getOrders(); // outside session\n\nExplanation:\n- Session is closed\n- Proxy cannot fetch data\n\nFix:\n- Use fetch join\n- Use DTO\n- Open session in view (not recommended)"
+            },
+            {
+              "category": "Collections",
+              "difficulty": "Hard",
+              "company": ["Microsoft"],
+              "q": "Why is HashSet faster than ArrayList for search?",
+              "a": "HashSet uses hashing (O(1)) while ArrayList uses linear search (O(n)).\n\nExample:\nset.contains(x);\n\nExplanation:\n- HashSet → constant time\n- ArrayList → loop through elements"
+            },
+            {
+              "category": "Concurrency",
+              "difficulty": "Hard",
+              "company": ["Google"],
+              "q": "What is false sharing in multithreading?",
+              "a": "False sharing occurs when threads modify variables in same cache line causing performance issues.\n\nExplanation:\n- CPU cache invalidation happens\n- Slows down performance\n\nFix:\n- Padding variables\n- Use @Contended"
+            },
+            {
+              "category": "System Design",
+              "difficulty": "Hard",
+              "company": ["Amazon"],
+              "q": "How would you handle cache stampede?",
+              "a": "Cache stampede happens when many requests hit DB after cache expires.\n\nSolution:\n- Use cache locking\n- Use staggered expiry\n- Use background refresh"
+            },
+            {
+              "category": "Microservices",
+              "difficulty": "Hard",
+              "company": ["Flipkart"],
+              "q": "What is idempotency and why is it important?",
+              "a": "Idempotency means same request gives same result.\n\nExample:\nPOST payment API with unique ID\n\nExplanation:\n- Prevent duplicate processing\n- Important for retries in distributed systems"
+            },
+            {
+              "category": "JVM",
+              "difficulty": "Hard",
+              "company": ["Oracle"],
+              "q": "What is GC thrashing?",
+              "a": "GC thrashing occurs when JVM spends most time doing GC instead of application work.\n\nExplanation:\n- Frequent GC cycles\n- Low throughput\n\nFix:\n- Increase heap\n- Tune GC"
+            },
+            {
+              "category": "Java 8+",
+              "difficulty": "Hard",
+              "company": ["Amazon"],
+              "q": "Why is stream not reusable?",
+              "a": "Streams are consumed after terminal operation.\n\nExample:\nstream.forEach(...);\nstream.forEach(...); // error\n\nExplanation:\n- Stream pipeline closes after use\n- Must recreate stream"
+            },
+            {
+              "category": "Exception Handling",
+              "difficulty": "Hard",
+              "company": ["Microsoft"],
+              "q": "Why should you avoid using exceptions for flow control?",
+              "a": "Exceptions are expensive and reduce readability.\n\nExplanation:\n- Stack trace creation cost\n- Not meant for normal logic"
+            },
+            {
+              "category": "Hibernate/JPA",
+              "difficulty": "Hard",
+              "company": ["Oracle"],
+              "q": "What is first-level cache in Hibernate?",
+              "a": "Session-level cache that stores objects within transaction.\n\nExplanation:\n- Avoids repeated DB calls\n- Enabled by default"
+            },
+            {
+              "category": "Multithreading",
+              "difficulty": "Hard",
+              "company": ["Google"],
+              "q": "What is thread pool and why is it used?",
+              "a": "Thread pool reuses threads instead of creating new ones.\n\nExample:\nExecutorService ex = Executors.newFixedThreadPool(5);\n\nExplanation:\n- Improves performance\n- Reduces overhead"
+            },
+            {
+              "category": "Collections",
+              "difficulty": "Hard",
+              "company": ["Amazon"],
+              "q": "Why does HashMap resize and what is impact?",
+              "a": "HashMap resizes when threshold exceeded.\n\nExplanation:\n- Rehashing occurs\n- Performance temporarily drops"
+            },
+            {
+              "category": "Spring Boot",
+              "difficulty": "Hard",
+              "company": ["Amazon"],
+              "q": "What is bean scope in Spring?",
+              "a": "Bean scope defines lifecycle.\n\nTypes:\n- Singleton\n- Prototype\n- Request\n- Session"
+            },
+            {
+              "category": "System Design",
+              "difficulty": "Hard",
+              "company": ["Google"],
+              "q": "How would you design a notification system?",
+              "a": "Use queue (Kafka), worker services, retry mechanism, and scaling.\n\nExplanation:\n- Async processing\n- Fault tolerance\n- Scalability"
+            }
+        ]
+        
